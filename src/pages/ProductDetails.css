@@ -1,0 +1,144 @@
+.product-details-page {
+  margin-top: 80px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.back-link:hover {
+  color: var(--color-charcoal);
+}
+
+.product-details-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+@media (min-width: 992px) {
+  .product-details-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+  }
+}
+
+.product-details-image {
+  background-color: var(--color-off-white);
+  aspect-ratio: 4/5;
+  width: 100%;
+}
+
+.product-details-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-category {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--color-gold);
+  display: block;
+  margin-bottom: 12px;
+}
+
+.product-title {
+  font-size: clamp(32px, 4vw, 48px);
+  margin-bottom: 16px;
+}
+
+.product-price {
+  font-size: 24px;
+  color: #555;
+  margin-bottom: 32px;
+}
+
+.product-description {
+  margin-bottom: 40px;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  padding: 32px 0;
+}
+
+.product-description p {
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 24px;
+}
+
+.product-description ul {
+  list-style: none;
+  padding: 0;
+}
+
+.product-description ul li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 12px;
+  color: #555;
+  font-size: 15px;
+}
+
+.product-description ul li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--color-gold);
+}
+
+.product-actions {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.quantity-selector {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  height: 48px;
+}
+
+.quantity-selector button {
+  width: 48px;
+  height: 100%;
+  font-size: 18px;
+  color: var(--color-charcoal);
+}
+
+.quantity-selector button:hover {
+  background-color: var(--color-off-white);
+}
+
+.quantity-selector span {
+  width: 48px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.add-to-cart {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 200px;
+}
+
+.product-shipping {
+  font-size: 13px;
+  color: #888;
+}
+
+.text-center {
+  text-align: center;
+}

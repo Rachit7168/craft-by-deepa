@@ -1,0 +1,36 @@
+{
+  "inquiries": [
+    {
+      "id": "1784441461160",
+      "name": "Rachit Makwana",
+      "email": "rachitmakwana15@gmail.com",
+      "type": "Cart Checkout",
+      "details": {
+        "items": [
+          {
+            "id": 1,
+            "name": "Classic Sunflower Bouquet",
+            "price": 45,
+            "category": "Sunflowers",
+            "image": "/images/sunflower_bouquet.png",
+            "description": "Brighten up any room with our signature handmade sunflower bouquet. Each petal is carefully crafted from premium yarn to ensure it retains its vibrant color and shape forever. Perfect for birthdays, graduation, or just because.",
+            "features": [
+              "Handcrafted with premium yarn",
+              "Hypoallergenic",
+              "Includes 5 large sunflowers and filler leaves"
+            ],
+            "quantity": 2
+          }
+        ],
+        "total": 90,
+        "phone": "9265019619",
+        "message": "I want duddu for my guduu"
+      },
+      "date": "2026-07-19T06:11:01.160Z",
+      "status": "Replied",
+      "paymentStatus": "Paid",
+      "paymentMethod": "Online",
+      "orderStatus": "Supplied"
+    }
+  ]
+}

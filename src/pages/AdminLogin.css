@@ -1,0 +1,33 @@
+.admin-login-page {
+  min-height: calc(100vh - 300px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-off-white);
+  padding: 24px;
+}
+
+.admin-login-card {
+  background-color: var(--color-surface);
+  padding: 40px;
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid var(--color-border);
+  text-align: center;
+}
+
+.admin-login-card h2 {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.admin-login-card p {
+  color: #666;
+  margin-bottom: 32px;
+  font-size: 14px;
+}
+
+.admin-login-card .form-group {
+  text-align: left;
+}

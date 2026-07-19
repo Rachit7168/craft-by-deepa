@@ -1,0 +1,78 @@
+.instagram-section {
+  background-color: var(--color-off-white);
+  padding: 80px 0;
+}
+
+.ig-handle {
+  display: inline-block;
+  margin-top: 12px;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  color: var(--color-charcoal);
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-gold);
+  padding-bottom: 2px;
+  transition: opacity 0.3s ease;
+}
+
+.ig-handle:hover {
+  opacity: 0.7;
+}
+
+.ig-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 48px;
+}
+
+@media (min-width: 768px) {
+  .ig-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  }
+}
+
+.ig-post {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.ig-post img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.ig-post:hover img {
+  transform: scale(1.05);
+}
+
+.ig-overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.ig-post:hover .ig-overlay {
+  opacity: 1;
+}
+
+.ig-overlay span {
+  color: #fff;
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid #fff;
+  padding: 8px 16px;
+  border-radius: 20px;
+}

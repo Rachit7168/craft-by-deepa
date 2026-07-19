@@ -1,0 +1,50 @@
+.custom-order-page {
+  margin-top: 80px;
+}
+
+.custom-order-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 60px;
+}
+
+@media (min-width: 992px) {
+  .custom-order-container {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+.custom-order-info h1 {
+  font-size: 40px;
+  margin-bottom: 24px;
+}
+
+.custom-order-info p {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+.custom-order-img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+
+.custom-order-form-wrapper {
+  background-color: var(--color-surface);
+  padding: 40px;
+  border: 1px solid var(--color-border);
+}
+
+.custom-order-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-submit {
+  margin-top: 16px;
+  width: 100%;
+}
